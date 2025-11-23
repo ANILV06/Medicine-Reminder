@@ -1,0 +1,44 @@
+.header {
+
+  width: 100%;
+  background: #1e293b;
+  padding: 15px 25px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.header h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.header nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #80dfff;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.header nav a:hover {
+  color: white;
+}
+
+.header nav a.active {
+  color: #80dfff;
+  
+
+}
+
+.active a{
+  
+}

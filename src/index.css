@@ -1,13 +1,65 @@
+/* Full Page Styling */
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
+  background: #0b0f19;
+  font-family: "Inter", Arial, sans-serif;
+  color: rgb(13, 12, 12);
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+/* MAIN HOME CONTAINER */
+.home-container {
+  text-align: center;
+  padding-top: 80px;
+}
+
+/* Title */
+.home-container h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #00eaff;
+}
+
+/* Subtitle */
+.home-container p {
+  font-size: 18px;
+  opacity: 0.8;
+  margin-bottom: 40px;
+}
+
+/* Button Box container */
+.button-box {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Home Page Buttons */
+.home-btn {
+  padding: 15px 30px;
+  font-size: 18px;
+  background: #1d2433;
+  border: 1px solid #00eaff;
+  color: #00eaff;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.home-btn:hover {
+  background: #00eaff;
+  color: #0b0f19;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .button-box {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .home-btn {
+    width: 220px;
+    margin: 0 auto;
+  }
 }

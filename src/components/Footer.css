@@ -1,0 +1,38 @@
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 12px;
+}
+
+.icon1 img {
+  width: 28px;
+  height: 28px;
+  
+}
+
+.icon1 img:hover {
+  transform: scale(1.15);
+
+}
+
+
+.copy {
+  text-align: center;
+  padding: 10px 0;
+}
+
+.copy p {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  color: #cccccc;
+  font-size: 14px;
+}
+
+.copy-icon {
+  width: 18px;
+  height: 18px;
+  opacity: 0.8;
+}

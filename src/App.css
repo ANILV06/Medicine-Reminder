@@ -1,38 +1,272 @@
-.App {
+/* ---------- GLOBAL RESET ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+
+body {
+  background: #0f172a;
+  color: white;
+  height: max-content;
+    /* Prevent header overlap */
+}
+
+
+/* ---------- HOME PAGE ---------- */
+
+.home-container {
   text-align: center;
+  margin-top: 40px;
+  
+  
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.button-box {
+  margin-top: 20px;
+  
+  justify-content: space-around;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.home-btn {
+  padding: 12px 20px;
+  margin: 10px;
+  border: none;
+  background: #4caf50;
+  color: white;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  
+  
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.div-btn{
+  border: 2px solid red;
+  width: 60%;
+  margin: 0px 30px 0px 30px ;
+  padding: 25px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  
+}
+.div-btn p{
+  text-align:justify;
+  font-family: Arial, sans-serif;
+  font-size: medium;
+}
+
+#mark{
+  color: palevioletred;
+  text-transform: capitalize;
+}
+
+
+
+.main-layout, .app-container {
+  padding: 0px;
+}
+
+
+/* ---------- INPUTS & BUTTONS ---------- */
+
+.input-field {
+  display: block;
+  
+  margin: 10px auto;
+  padding: 10px;
+  width: 50%;
+  border-radius: 6px;
+  border: none;
+}
+#input-main, .search-area{
+  margin-top: 100px;
+}
+
+.btn {
+  padding: 8px 16px;
+  border-radius: 5px;
+  
+  cursor: pointer;
+  border: none;
+}
+
+.btn-add {
+  background: #4caf50;
+  color: white;
+   display: block;
+  margin: 10px auto;
+  padding: 10px;
+  width: 280px;
+  border-radius: 6px;
+  border: none;
+}
+
+.btn-update {
+  background: orange;
+  color: white;
+   display: block;
+  margin: 10px auto;
+  padding: 10px;
+  width: 280px;
+  border-radius: 6px;
+  border: none;
+}
+
+/* 🟦 Transparent Glass Effect Card */
+.drug-card {
+  width: 60%;
+  margin: 0 auto;
+  padding: 25px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  margin-top: 30px;
+  text-align: left;
+}
+
+.drug-card h2 {
+  margin-bottom: 15px;
+  color: #8ecaff;
+}
+
+.drug-card p {
+  margin: 8px 0;
+  font-size: 18px;
+}
+
+/* ---------- REMINDER CARD ---------- */
+
+.card {
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.178);
+  border-radius: 15px;
+  backdrop-filter: blur(12px);
+  border-radius: 8px;
+  margin: 12px auto;
+  width: 50%;
+  color: black;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-left {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+}
+
+/* Buttons inside card */
+.card-btn {
+  padding: 6px 12px;
+  margin-left: 8px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-edit { background: #4caf50; color: white; }
+.btn-delete { background: #e53935; color: white; }
+
+.btn-edit:hover, .btn-delete:hover { opacity: 0.8; }
+
+
+/* ---------- FIXED HEADER ---------- */
+
+.main-header {
+  width: 100%;
+  background: #1e293b;
+  padding: 15px 25px;
   color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
 }
 
-.App-link {
-  color: #61dafb;
+.logo {
+  font-size: 22px;
+  font-weight: bold;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.main-header ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.main-header ul li a {
+  color: #93c5fd;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.main-header ul li a:hover {
+  color: white;
+  text-shadow: 0 0 10px #38bdf8;
+}
+
+
+/* ---------- FOOTER ---------- */
+body, .app-container {
+  padding-bottom: 80px;   /* same height as footer */
+  margin-bottom: 100px;
+}
+
+.footer {
+  width: 100%;
+  background: #111;
+  color: #fff;
+  padding: 8px 10px;
+  text-align: center;
+
+  position: fixed;
+  left: 0;
+  bottom: 0;
+
+  z-index: 999; /* ensures it stays above content */
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.icon1 {
+  font-size: 22px;
+  color: #93c5fd;
+  transition: 0.3s;
+}
+
+.icon1:hover {
+  color: white;
+  text-shadow: 0 0 10px #38bdf8;
+}
+
+.copy {
+  margin-top: 12px;
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+.copy img {
+  width: 18px;
+  vertical-align: middle;
+  margin-right: 5px;
 }
